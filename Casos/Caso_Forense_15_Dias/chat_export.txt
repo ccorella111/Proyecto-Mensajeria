@@ -1,0 +1,729 @@
+[01/06/2026 07:00:00] Sujeto OIJ_Falso: Ojo con el paquete que se envió.
+[01/06/2026 07:17:00] Ana (Logística): La mercancía ya está distribuida.
+[01/06/2026 07:34:00] Juan Pérez: Ok, enterado.
+[01/06/2026 07:52:00] Ana (Logística): ¿El jefe sabe de este movimiento?
+[01/06/2026 08:09:00] Carlos (Mecánico): Ok, enterado.
+[01/06/2026 08:26:00] Carlos (Mecánico): ¿El jefe sabe de este movimiento?
+[01/06/2026 08:44:00] Sujeto OIJ_Falso: [Adjunto: evidencia_dia01_01.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[01/06/2026 09:01:00] Sujeto OIJ_Falso: [Adjunto: evidencia_dia01_02.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[01/06/2026 09:18:00] Carlos (Mecánico): Todo bien por acá.
+[01/06/2026 09:36:00] Ana (Logística): [Adjunto: evidencia_dia01_03.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[01/06/2026 09:53:00] Juan Pérez: Lleve el dinero en efectivo completo.
+[01/06/2026 10:10:00] Juan Pérez: [Adjunto: evidencia_dia01_04.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[01/06/2026 10:28:00] Juan Pérez: Me avisa cualquier cosa.
+[01/06/2026 10:45:00] Ana (Logística): Mantenga el perfil bajo hoy.
+[01/06/2026 11:02:00] Juan Pérez: Todo bien por acá.
+[01/06/2026 11:20:00] Juan Pérez: Voy saliendo del taller.
+[01/06/2026 11:37:00] Ana (Logística): ¿Cómo va el día?
+[01/06/2026 11:54:00] Juan Pérez: Todo bien por acá.
+[01/06/2026 12:12:00] Sujeto OIJ_Falso: [Adjunto: evidencia_dia01_05.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[01/06/2026 12:29:00] Sujeto OIJ_Falso: [Adjunto: evidencia_dia01_06.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[01/06/2026 12:46:00] Sujeto OIJ_Falso: Hablamos más tarde.
+[01/06/2026 13:04:00] Ana (Logística): Todo bien por acá.
+[01/06/2026 13:21:00] Ana (Logística): Voy saliendo del taller.
+[01/06/2026 13:38:00] Juan Pérez: Me avisa cualquier cosa.
+[01/06/2026 13:56:00] Juan Pérez: Voy saliendo del taller.
+[01/06/2026 14:13:00] Juan Pérez: ¿Cómo va el día?
+[01/06/2026 14:30:00] Carlos (Mecánico): [Adjunto: evidencia_dia01_07.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[01/06/2026 14:48:00] Juan Pérez: Qué clima más loco.
+[01/06/2026 15:05:00] Sujeto OIJ_Falso: [Adjunto: evidencia_dia01_08.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[01/06/2026 15:22:00] Ana (Logística): Me avisa cualquier cosa.
+[01/06/2026 15:40:00] Sujeto OIJ_Falso: Voy saliendo del taller.
+[01/06/2026 15:57:00] Carlos (Mecánico): Dele, coordinamos luego.
+[01/06/2026 16:14:00] Ana (Logística): [Adjunto: evidencia_dia01_09.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[01/06/2026 16:32:00] Sujeto OIJ_Falso: ¿El jefe sabe de este movimiento?
+[01/06/2026 16:49:00] Juan Pérez: Qué clima más loco.
+[01/06/2026 17:06:00] Sujeto OIJ_Falso: Tenga cuidado con la policía en la zona.
+[01/06/2026 17:24:00] Carlos (Mecánico): Tenga cuidado con la policía en la zona.
+[01/06/2026 17:41:00] Carlos (Mecánico): Todo bien por acá.
+[01/06/2026 17:58:00] Ana (Logística): [Adjunto: evidencia_dia01_10.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[01/06/2026 18:16:00] Sujeto OIJ_Falso: Voy saliendo del taller.
+[01/06/2026 18:33:00] Juan Pérez: Voy saliendo del taller.
+[01/06/2026 18:50:00] Ana (Logística): Dele, coordinamos luego.
+[01/06/2026 19:08:00] Ana (Logística): Qué clima más loco.
+[01/06/2026 19:25:00] Ana (Logística): Ok, enterado.
+[01/06/2026 19:42:00] Ana (Logística): Qué clima más loco.
+[02/06/2026 07:00:00] Juan Pérez: Tenga cuidado con la policía en la zona.
+[02/06/2026 07:17:00] Juan Pérez: Dele, coordinamos luego.
+[02/06/2026 07:34:00] Sujeto OIJ_Falso: Qué clima más loco.
+[02/06/2026 07:52:00] Ana (Logística): Hablamos más tarde.
+[02/06/2026 08:09:00] Ana (Logística): ¿Cómo va el día?
+[02/06/2026 08:26:00] Juan Pérez: Hablamos más tarde.
+[02/06/2026 08:44:00] Juan Pérez: [Adjunto: evidencia_dia02_01.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[02/06/2026 09:01:00] Carlos (Mecánico): Revisé los papeles y todo calza.
+[02/06/2026 09:18:00] Ana (Logística): Qué clima más loco.
+[02/06/2026 09:36:00] Ana (Logística): ¿El jefe sabe de este movimiento?
+[02/06/2026 09:53:00] Juan Pérez: Todo bien por acá.
+[02/06/2026 10:10:00] Juan Pérez: La mercancía ya está distribuida.
+[02/06/2026 10:28:00] Carlos (Mecánico): Dele, coordinamos luego.
+[02/06/2026 10:45:00] Ana (Logística): Dele, coordinamos luego.
+[02/06/2026 11:02:00] Sujeto OIJ_Falso: Voy saliendo del taller.
+[02/06/2026 11:20:00] Ana (Logística): Dele, coordinamos luego.
+[02/06/2026 11:37:00] Ana (Logística): Tenga cuidado con la policía en la zona.
+[02/06/2026 11:54:00] Ana (Logística): Dele, coordinamos luego.
+[02/06/2026 12:12:00] Ana (Logística): [Adjunto: evidencia_dia02_02.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[02/06/2026 12:29:00] Sujeto OIJ_Falso: Voy saliendo del taller.
+[02/06/2026 12:46:00] Carlos (Mecánico): Dele, coordinamos luego.
+[02/06/2026 13:04:00] Ana (Logística): ¿Cómo va el día?
+[02/06/2026 13:21:00] Juan Pérez: Me avisa cualquier cosa.
+[02/06/2026 13:38:00] Sujeto OIJ_Falso: Revisé los papeles y todo calza.
+[02/06/2026 13:56:00] Juan Pérez: Ok, enterado.
+[02/06/2026 14:13:00] Juan Pérez: Hablamos más tarde.
+[02/06/2026 14:30:00] Carlos (Mecánico): Todo bien por acá.
+[02/06/2026 14:48:00] Juan Pérez: Hablamos más tarde.
+[02/06/2026 15:05:00] Juan Pérez: Qué clima más loco.
+[02/06/2026 15:22:00] Sujeto OIJ_Falso: Ok, enterado.
+[02/06/2026 15:40:00] Carlos (Mecánico): Ok, enterado.
+[02/06/2026 15:57:00] Juan Pérez: La mercancía ya está distribuida.
+[02/06/2026 16:14:00] Ana (Logística): Me avisa cualquier cosa.
+[02/06/2026 16:32:00] Sujeto OIJ_Falso: Hablamos más tarde.
+[02/06/2026 16:49:00] Sujeto OIJ_Falso: [Adjunto: evidencia_dia02_03.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[02/06/2026 17:06:00] Ana (Logística): Voy saliendo del taller.
+[02/06/2026 17:24:00] Sujeto OIJ_Falso: Ok, enterado.
+[02/06/2026 17:41:00] Juan Pérez: Me avisa cualquier cosa.
+[02/06/2026 17:58:00] Juan Pérez: Todo bien por acá.
+[02/06/2026 18:16:00] Sujeto OIJ_Falso: Voy saliendo del taller.
+[02/06/2026 18:33:00] Carlos (Mecánico): Ok, enterado.
+[02/06/2026 18:50:00] Ana (Logística): Ojo con el paquete que se envió.
+[02/06/2026 19:08:00] Ana (Logística): Todo bien por acá.
+[02/06/2026 19:25:00] Ana (Logística): Voy saliendo del taller.
+[02/06/2026 19:42:00] Sujeto OIJ_Falso: Qué clima más loco.
+[03/06/2026 07:00:00] Juan Pérez: Todo bien por acá.
+[03/06/2026 07:13:00] Carlos (Mecánico): ¿Cómo va el día?
+[03/06/2026 07:26:00] Juan Pérez: Ok, enterado.
+[03/06/2026 07:40:00] Sujeto OIJ_Falso: Tenga cuidado con la policía en la zona.
+[03/06/2026 07:53:00] Carlos (Mecánico): Qué clima más loco.
+[03/06/2026 08:07:00] Juan Pérez: Hablamos más tarde.
+[03/06/2026 08:20:00] Juan Pérez: Qué clima más loco.
+[03/06/2026 08:34:00] Sujeto OIJ_Falso: [Adjunto: evidencia_dia03_01.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[03/06/2026 08:47:00] Sujeto OIJ_Falso: La mercancía ya está distribuida.
+[03/06/2026 09:01:00] Juan Pérez: Voy saliendo del taller.
+[03/06/2026 09:14:00] Juan Pérez: Voy saliendo del taller.
+[03/06/2026 09:27:00] Carlos (Mecánico): Voy saliendo del taller.
+[03/06/2026 09:41:00] Sujeto OIJ_Falso: Me avisa cualquier cosa.
+[03/06/2026 09:54:00] Ana (Logística): Hablamos más tarde.
+[03/06/2026 10:08:00] Sujeto OIJ_Falso: Ok, enterado.
+[03/06/2026 10:21:00] Carlos (Mecánico): [Adjunto: evidencia_dia03_02.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[03/06/2026 10:35:00] Juan Pérez: Revisé los papeles y todo calza.
+[03/06/2026 10:48:00] Sujeto OIJ_Falso: Qué clima más loco.
+[03/06/2026 11:02:00] Carlos (Mecánico): Hablamos más tarde.
+[03/06/2026 11:15:00] Sujeto OIJ_Falso: Ok, enterado.
+[03/06/2026 11:28:00] Carlos (Mecánico): La mercancía ya está distribuida.
+[03/06/2026 11:42:00] Juan Pérez: La mercancía ya está distribuida.
+[03/06/2026 11:55:00] Sujeto OIJ_Falso: [Adjunto: evidencia_dia03_03.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[03/06/2026 12:09:00] Ana (Logística): ¿Cómo va el día?
+[03/06/2026 12:22:00] Carlos (Mecánico): ¿Cómo va el día?
+[03/06/2026 12:36:00] Ana (Logística): [Adjunto: evidencia_dia03_04.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[03/06/2026 12:49:00] Juan Pérez: Todo bien por acá.
+[03/06/2026 13:03:00] Ana (Logística): Lleve el dinero en efectivo completo.
+[03/06/2026 13:16:00] Carlos (Mecánico): Ok, enterado.
+[03/06/2026 13:30:00] Ana (Logística): Qué clima más loco.
+[03/06/2026 13:43:00] Ana (Logística): Todo bien por acá.
+[03/06/2026 13:56:00] Ana (Logística): Hablamos más tarde.
+[03/06/2026 14:10:00] Sujeto OIJ_Falso: ¿Cómo va el día?
+[03/06/2026 14:23:00] Sujeto OIJ_Falso: Voy saliendo del taller.
+[03/06/2026 14:37:00] Juan Pérez: Dele, coordinamos luego.
+[03/06/2026 14:50:00] Juan Pérez: Me avisa cualquier cosa.
+[03/06/2026 15:04:00] Carlos (Mecánico): Hablamos más tarde.
+[03/06/2026 15:17:00] Carlos (Mecánico): ¿Cómo va el día?
+[03/06/2026 15:31:00] Ana (Logística): ¿El jefe sabe de este movimiento?
+[03/06/2026 15:44:00] Sujeto OIJ_Falso: Revisé los papeles y todo calza.
+[03/06/2026 15:57:00] Ana (Logística): Voy saliendo del taller.
+[03/06/2026 16:11:00] Sujeto OIJ_Falso: Ok, enterado.
+[03/06/2026 16:24:00] Ana (Logística): Qué clima más loco.
+[03/06/2026 16:38:00] Sujeto OIJ_Falso: Dele, coordinamos luego.
+[03/06/2026 16:51:00] Juan Pérez: ¿Cómo va el día?
+[03/06/2026 17:05:00] Juan Pérez: Qué clima más loco.
+[03/06/2026 17:18:00] Juan Pérez: Qué clima más loco.
+[03/06/2026 17:32:00] Ana (Logística): Revisé los papeles y todo calza.
+[03/06/2026 17:45:00] Carlos (Mecánico): ¿El jefe sabe de este movimiento?
+[03/06/2026 17:58:00] Ana (Logística): Me avisa cualquier cosa.
+[03/06/2026 18:12:00] Sujeto OIJ_Falso: ¿Cómo va el día?
+[03/06/2026 18:25:00] Carlos (Mecánico): Revisé los papeles y todo calza.
+[03/06/2026 18:39:00] Ana (Logística): Qué clima más loco.
+[03/06/2026 18:52:00] Ana (Logística): Me avisa cualquier cosa.
+[03/06/2026 19:06:00] Juan Pérez: Mantenga el perfil bajo hoy.
+[03/06/2026 19:19:00] Carlos (Mecánico): Todo bien por acá.
+[03/06/2026 19:33:00] Juan Pérez: Hablamos más tarde.
+[03/06/2026 19:46:00] Carlos (Mecánico): Dele, coordinamos luego.
+[04/06/2026 07:00:00] Sujeto OIJ_Falso: Me avisa cualquier cosa.
+[04/06/2026 07:16:00] Ana (Logística): Todo bien por acá.
+[04/06/2026 07:32:00] Juan Pérez: Ok, enterado.
+[04/06/2026 07:48:00] Ana (Logística): Me avisa cualquier cosa.
+[04/06/2026 08:05:00] Juan Pérez: Hablamos más tarde.
+[04/06/2026 08:21:00] Ana (Logística): Dele, coordinamos luego.
+[04/06/2026 08:37:00] Juan Pérez: La mercancía ya está distribuida.
+[04/06/2026 08:53:00] Carlos (Mecánico): Ok, enterado.
+[04/06/2026 09:10:00] Carlos (Mecánico): Dele, coordinamos luego.
+[04/06/2026 09:26:00] Juan Pérez: Revisé los papeles y todo calza.
+[04/06/2026 09:42:00] Carlos (Mecánico): Revisé los papeles y todo calza.
+[04/06/2026 09:58:00] Carlos (Mecánico): Ok, enterado.
+[04/06/2026 10:15:00] Sujeto OIJ_Falso: Ok, enterado.
+[04/06/2026 10:31:00] Sujeto OIJ_Falso: Lleve el dinero en efectivo completo.
+[04/06/2026 10:47:00] Ana (Logística): Me avisa cualquier cosa.
+[04/06/2026 11:03:00] Juan Pérez: Lleve el dinero en efectivo completo.
+[04/06/2026 11:20:00] Juan Pérez: Qué clima más loco.
+[04/06/2026 11:36:00] Sujeto OIJ_Falso: Qué clima más loco.
+[04/06/2026 11:52:00] Sujeto OIJ_Falso: Hablamos más tarde.
+[04/06/2026 12:08:00] Carlos (Mecánico): [Adjunto: evidencia_dia04_01.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[04/06/2026 12:25:00] Carlos (Mecánico): [Adjunto: evidencia_dia04_02.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[04/06/2026 12:41:00] Ana (Logística): Voy saliendo del taller.
+[04/06/2026 12:57:00] Sujeto OIJ_Falso: Qué clima más loco.
+[04/06/2026 13:13:00] Ana (Logística): Mantenga el perfil bajo hoy.
+[04/06/2026 13:30:00] Juan Pérez: Revisé los papeles y todo calza.
+[04/06/2026 13:46:00] Carlos (Mecánico): Lleve el dinero en efectivo completo.
+[04/06/2026 14:02:00] Sujeto OIJ_Falso: La mercancía ya está distribuida.
+[04/06/2026 14:18:00] Juan Pérez: Dele, coordinamos luego.
+[04/06/2026 14:35:00] Carlos (Mecánico): Qué clima más loco.
+[04/06/2026 14:51:00] Ana (Logística): Voy saliendo del taller.
+[04/06/2026 15:07:00] Sujeto OIJ_Falso: [Adjunto: evidencia_dia04_03.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[04/06/2026 15:23:00] Juan Pérez: Me avisa cualquier cosa.
+[04/06/2026 15:40:00] Carlos (Mecánico): [Adjunto: evidencia_dia04_04.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[04/06/2026 15:56:00] Sujeto OIJ_Falso: Hablamos más tarde.
+[04/06/2026 16:12:00] Sujeto OIJ_Falso: Me avisa cualquier cosa.
+[04/06/2026 16:28:00] Sujeto OIJ_Falso: [Adjunto: evidencia_dia04_05.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[04/06/2026 16:45:00] Ana (Logística): Voy saliendo del taller.
+[04/06/2026 17:01:00] Juan Pérez: Todo bien por acá.
+[04/06/2026 17:17:00] Juan Pérez: Revisé los papeles y todo calza.
+[04/06/2026 17:33:00] Sujeto OIJ_Falso: Ok, enterado.
+[04/06/2026 17:50:00] Sujeto OIJ_Falso: Voy saliendo del taller.
+[04/06/2026 18:06:00] Ana (Logística): Tenga cuidado con la policía en la zona.
+[04/06/2026 18:22:00] Carlos (Mecánico): Ok, enterado.
+[04/06/2026 18:38:00] Juan Pérez: Dele, coordinamos luego.
+[04/06/2026 18:55:00] Sujeto OIJ_Falso: Voy saliendo del taller.
+[04/06/2026 19:11:00] Juan Pérez: Todo bien por acá.
+[04/06/2026 19:27:00] Sujeto OIJ_Falso: Mantenga el perfil bajo hoy.
+[04/06/2026 19:43:00] Juan Pérez: ¿Cómo va el día?
+[05/06/2026 07:00:00] Sujeto OIJ_Falso: Hablamos más tarde.
+[05/06/2026 07:18:00] Sujeto OIJ_Falso: Revisé los papeles y todo calza.
+[05/06/2026 07:37:00] Ana (Logística): Hablamos más tarde.
+[05/06/2026 07:55:00] Sujeto OIJ_Falso: Dele, coordinamos luego.
+[05/06/2026 08:14:00] Sujeto OIJ_Falso: Qué clima más loco.
+[05/06/2026 08:32:00] Sujeto OIJ_Falso: Ojo con el paquete que se envió.
+[05/06/2026 08:51:00] Juan Pérez: Revisé los papeles y todo calza.
+[05/06/2026 09:10:00] Sujeto OIJ_Falso: [Adjunto: evidencia_dia05_01.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[05/06/2026 09:28:00] Juan Pérez: ¿Cómo va el día?
+[05/06/2026 09:47:00] Juan Pérez: ¿Cómo va el día?
+[05/06/2026 10:05:00] Juan Pérez: Ok, enterado.
+[05/06/2026 10:24:00] Juan Pérez: Voy saliendo del taller.
+[05/06/2026 10:42:00] Juan Pérez: Dele, coordinamos luego.
+[05/06/2026 11:01:00] Carlos (Mecánico): [Adjunto: evidencia_dia05_02.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[05/06/2026 11:20:00] Carlos (Mecánico): Ojo con el paquete que se envió.
+[05/06/2026 11:38:00] Juan Pérez: ¿Cómo va el día?
+[05/06/2026 11:57:00] Sujeto OIJ_Falso: Tenga cuidado con la policía en la zona.
+[05/06/2026 12:15:00] Sujeto OIJ_Falso: ¿El jefe sabe de este movimiento?
+[05/06/2026 12:34:00] Sujeto OIJ_Falso: Voy saliendo del taller.
+[05/06/2026 12:52:00] Ana (Logística): Revisé los papeles y todo calza.
+[05/06/2026 13:11:00] Juan Pérez: [Adjunto: evidencia_dia05_03.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[05/06/2026 13:30:00] Sujeto OIJ_Falso: Hablamos más tarde.
+[05/06/2026 13:48:00] Juan Pérez: Revisé los papeles y todo calza.
+[05/06/2026 14:07:00] Carlos (Mecánico): Voy saliendo del taller.
+[05/06/2026 14:25:00] Juan Pérez: Voy saliendo del taller.
+[05/06/2026 14:44:00] Ana (Logística): [Adjunto: evidencia_dia05_04.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[05/06/2026 15:02:00] Juan Pérez: Qué clima más loco.
+[05/06/2026 15:21:00] Sujeto OIJ_Falso: Revisé los papeles y todo calza.
+[05/06/2026 15:40:00] Juan Pérez: Voy saliendo del taller.
+[05/06/2026 15:58:00] Sujeto OIJ_Falso: Qué clima más loco.
+[05/06/2026 16:17:00] Sujeto OIJ_Falso: Qué clima más loco.
+[05/06/2026 16:35:00] Ana (Logística): [Adjunto: evidencia_dia05_05.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[05/06/2026 16:54:00] Juan Pérez: Ok, enterado.
+[05/06/2026 17:12:00] Carlos (Mecánico): Ojo con el paquete que se envió.
+[05/06/2026 17:31:00] Carlos (Mecánico): Tenga cuidado con la policía en la zona.
+[05/06/2026 17:50:00] Sujeto OIJ_Falso: Voy saliendo del taller.
+[05/06/2026 18:08:00] Juan Pérez: [Adjunto: evidencia_dia05_06.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[05/06/2026 18:27:00] Juan Pérez: Mantenga el perfil bajo hoy.
+[05/06/2026 18:45:00] Juan Pérez: Qué clima más loco.
+[05/06/2026 19:04:00] Sujeto OIJ_Falso: Mantenga el perfil bajo hoy.
+[05/06/2026 19:22:00] Carlos (Mecánico): Ok, enterado.
+[05/06/2026 19:41:00] Sujeto OIJ_Falso: Dele, coordinamos luego.
+[06/06/2026 07:00:00] Sujeto OIJ_Falso: ¿El jefe sabe de este movimiento?
+[06/06/2026 07:13:00] Sujeto OIJ_Falso: Me avisa cualquier cosa.
+[06/06/2026 07:26:00] Juan Pérez: La mercancía ya está distribuida.
+[06/06/2026 07:39:00] Sujeto OIJ_Falso: Todo bien por acá.
+[06/06/2026 07:52:00] Juan Pérez: Revisé los papeles y todo calza.
+[06/06/2026 08:06:00] Carlos (Mecánico): Ok, enterado.
+[06/06/2026 08:19:00] Sujeto OIJ_Falso: Qué clima más loco.
+[06/06/2026 08:32:00] Sujeto OIJ_Falso: Qué clima más loco.
+[06/06/2026 08:45:00] Sujeto OIJ_Falso: Me avisa cualquier cosa.
+[06/06/2026 08:58:00] Sujeto OIJ_Falso: [Adjunto: evidencia_dia06_01.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[06/06/2026 09:12:00] Juan Pérez: Tenga cuidado con la policía en la zona.
+[06/06/2026 09:25:00] Carlos (Mecánico): [Adjunto: evidencia_dia06_02.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[06/06/2026 09:38:00] Juan Pérez: Voy saliendo del taller.
+[06/06/2026 09:51:00] Juan Pérez: Qué clima más loco.
+[06/06/2026 10:05:00] Ana (Logística): Dele, coordinamos luego.
+[06/06/2026 10:18:00] Sujeto OIJ_Falso: Hablamos más tarde.
+[06/06/2026 10:31:00] Ana (Logística): ¿Cómo va el día?
+[06/06/2026 10:44:00] Carlos (Mecánico): Todo bien por acá.
+[06/06/2026 10:57:00] Sujeto OIJ_Falso: Qué clima más loco.
+[06/06/2026 11:11:00] Juan Pérez: Ok, enterado.
+[06/06/2026 11:24:00] Carlos (Mecánico): Todo bien por acá.
+[06/06/2026 11:37:00] Juan Pérez: Todo bien por acá.
+[06/06/2026 11:50:00] Juan Pérez: Ok, enterado.
+[06/06/2026 12:04:00] Juan Pérez: Hablamos más tarde.
+[06/06/2026 12:17:00] Ana (Logística): Tenga cuidado con la policía en la zona.
+[06/06/2026 12:30:00] Carlos (Mecánico): [Adjunto: evidencia_dia06_03.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[06/06/2026 12:43:00] Ana (Logística): Hablamos más tarde.
+[06/06/2026 12:56:00] Juan Pérez: Qué clima más loco.
+[06/06/2026 13:10:00] Carlos (Mecánico): Todo bien por acá.
+[06/06/2026 13:23:00] Juan Pérez: [Adjunto: evidencia_dia06_04.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[06/06/2026 13:36:00] Juan Pérez: Voy saliendo del taller.
+[06/06/2026 13:49:00] Juan Pérez: Qué clima más loco.
+[06/06/2026 14:03:00] Sujeto OIJ_Falso: Qué clima más loco.
+[06/06/2026 14:16:00] Sujeto OIJ_Falso: Hablamos más tarde.
+[06/06/2026 14:29:00] Juan Pérez: Revisé los papeles y todo calza.
+[06/06/2026 14:42:00] Juan Pérez: Qué clima más loco.
+[06/06/2026 14:55:00] Ana (Logística): [Adjunto: evidencia_dia06_05.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[06/06/2026 15:09:00] Ana (Logística): Lleve el dinero en efectivo completo.
+[06/06/2026 15:22:00] Ana (Logística): ¿El jefe sabe de este movimiento?
+[06/06/2026 15:35:00] Carlos (Mecánico): Voy saliendo del taller.
+[06/06/2026 15:48:00] Sujeto OIJ_Falso: Hablamos más tarde.
+[06/06/2026 16:02:00] Carlos (Mecánico): Qué clima más loco.
+[06/06/2026 16:15:00] Sujeto OIJ_Falso: Dele, coordinamos luego.
+[06/06/2026 16:28:00] Carlos (Mecánico): Dele, coordinamos luego.
+[06/06/2026 16:41:00] Sujeto OIJ_Falso: Me avisa cualquier cosa.
+[06/06/2026 16:54:00] Juan Pérez: Todo bien por acá.
+[06/06/2026 17:08:00] Juan Pérez: Hablamos más tarde.
+[06/06/2026 17:21:00] Carlos (Mecánico): Qué clima más loco.
+[06/06/2026 17:34:00] Juan Pérez: Mantenga el perfil bajo hoy.
+[06/06/2026 17:47:00] Ana (Logística): [Adjunto: evidencia_dia06_06.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[06/06/2026 18:01:00] Juan Pérez: Qué clima más loco.
+[06/06/2026 18:14:00] Carlos (Mecánico): Revisé los papeles y todo calza.
+[06/06/2026 18:27:00] Carlos (Mecánico): Voy saliendo del taller.
+[06/06/2026 18:40:00] Sujeto OIJ_Falso: Ok, enterado.
+[06/06/2026 18:53:00] Ana (Logística): Hablamos más tarde.
+[06/06/2026 19:07:00] Juan Pérez: Dele, coordinamos luego.
+[06/06/2026 19:20:00] Carlos (Mecánico): Todo bien por acá.
+[06/06/2026 19:33:00] Ana (Logística): Dele, coordinamos luego.
+[06/06/2026 19:46:00] Juan Pérez: Qué clima más loco.
+[07/06/2026 07:00:00] Carlos (Mecánico): Dele, coordinamos luego.
+[07/06/2026 07:19:00] Ana (Logística): Revisé los papeles y todo calza.
+[07/06/2026 07:38:00] Ana (Logística): Qué clima más loco.
+[07/06/2026 07:57:00] Carlos (Mecánico): Qué clima más loco.
+[07/06/2026 08:16:00] Sujeto OIJ_Falso: Todo bien por acá.
+[07/06/2026 08:35:00] Ana (Logística): Dele, coordinamos luego.
+[07/06/2026 08:54:00] Juan Pérez: Hablamos más tarde.
+[07/06/2026 09:13:00] Carlos (Mecánico): [Adjunto: evidencia_dia07_01.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[07/06/2026 09:32:00] Carlos (Mecánico): Hablamos más tarde.
+[07/06/2026 09:51:00] Ana (Logística): [Adjunto: evidencia_dia07_02.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[07/06/2026 10:10:00] Ana (Logística): Todo bien por acá.
+[07/06/2026 10:29:00] Ana (Logística): [Adjunto: evidencia_dia07_03.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[07/06/2026 10:48:00] Juan Pérez: [Adjunto: evidencia_dia07_04.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[07/06/2026 11:07:00] Ana (Logística): Todo bien por acá.
+[07/06/2026 11:26:00] Ana (Logística): [Adjunto: evidencia_dia07_05.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[07/06/2026 11:45:00] Sujeto OIJ_Falso: Me avisa cualquier cosa.
+[07/06/2026 12:04:00] Ana (Logística): Dele, coordinamos luego.
+[07/06/2026 12:23:00] Carlos (Mecánico): ¿Cómo va el día?
+[07/06/2026 12:42:00] Sujeto OIJ_Falso: ¿Cómo va el día?
+[07/06/2026 13:01:00] Ana (Logística): Hablamos más tarde.
+[07/06/2026 13:20:00] Carlos (Mecánico): Todo bien por acá.
+[07/06/2026 13:39:00] Ana (Logística): Qué clima más loco.
+[07/06/2026 13:58:00] Sujeto OIJ_Falso: Ok, enterado.
+[07/06/2026 14:17:00] Juan Pérez: Ok, enterado.
+[07/06/2026 14:36:00] Ana (Logística): [Adjunto: evidencia_dia07_06.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[07/06/2026 14:55:00] Juan Pérez: Todo bien por acá.
+[07/06/2026 15:14:00] Sujeto OIJ_Falso: [Adjunto: evidencia_dia07_07.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[07/06/2026 15:33:00] Ana (Logística): ¿Cómo va el día?
+[07/06/2026 15:52:00] Carlos (Mecánico): ¿El jefe sabe de este movimiento?
+[07/06/2026 16:11:00] Ana (Logística): Todo bien por acá.
+[07/06/2026 16:30:00] Sujeto OIJ_Falso: Tenga cuidado con la policía en la zona.
+[07/06/2026 16:49:00] Juan Pérez: Todo bien por acá.
+[07/06/2026 17:08:00] Sujeto OIJ_Falso: Dele, coordinamos luego.
+[07/06/2026 17:27:00] Juan Pérez: Voy saliendo del taller.
+[07/06/2026 17:46:00] Ana (Logística): Voy saliendo del taller.
+[07/06/2026 18:05:00] Juan Pérez: Lleve el dinero en efectivo completo.
+[07/06/2026 18:24:00] Carlos (Mecánico): Dele, coordinamos luego.
+[07/06/2026 18:43:00] Carlos (Mecánico): Voy saliendo del taller.
+[07/06/2026 19:02:00] Sujeto OIJ_Falso: Dele, coordinamos luego.
+[07/06/2026 19:21:00] Ana (Logística): Revisé los papeles y todo calza.
+[07/06/2026 19:40:00] Sujeto OIJ_Falso: Qué clima más loco.
+[08/06/2026 07:00:00] Juan Pérez: Dele, coordinamos luego.
+[08/06/2026 07:15:00] Sujeto OIJ_Falso: ¿El jefe sabe de este movimiento?
+[08/06/2026 07:31:00] Sujeto OIJ_Falso: Hablamos más tarde.
+[08/06/2026 07:46:00] Ana (Logística): Hablamos más tarde.
+[08/06/2026 08:02:00] Sujeto OIJ_Falso: Hablamos más tarde.
+[08/06/2026 08:18:00] Juan Pérez: Ok, enterado.
+[08/06/2026 08:33:00] Juan Pérez: [Adjunto: evidencia_dia08_01.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[08/06/2026 08:49:00] Juan Pérez: Me avisa cualquier cosa.
+[08/06/2026 09:04:00] Juan Pérez: Ok, enterado.
+[08/06/2026 09:20:00] Juan Pérez: Lleve el dinero en efectivo completo.
+[08/06/2026 09:36:00] Sujeto OIJ_Falso: Todo bien por acá.
+[08/06/2026 09:51:00] Juan Pérez: Todo bien por acá.
+[08/06/2026 10:07:00] Juan Pérez: [Adjunto: evidencia_dia08_02.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[08/06/2026 10:22:00] Ana (Logística): Revisé los papeles y todo calza.
+[08/06/2026 10:38:00] Juan Pérez: Hablamos más tarde.
+[08/06/2026 10:54:00] Juan Pérez: Hablamos más tarde.
+[08/06/2026 11:09:00] Sujeto OIJ_Falso: Tenga cuidado con la policía en la zona.
+[08/06/2026 11:25:00] Juan Pérez: Ok, enterado.
+[08/06/2026 11:40:00] Sujeto OIJ_Falso: Dele, coordinamos luego.
+[08/06/2026 11:56:00] Carlos (Mecánico): ¿Cómo va el día?
+[08/06/2026 12:12:00] Juan Pérez: Revisé los papeles y todo calza.
+[08/06/2026 12:27:00] Carlos (Mecánico): Hablamos más tarde.
+[08/06/2026 12:43:00] Carlos (Mecánico): [Adjunto: evidencia_dia08_03.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[08/06/2026 12:58:00] Carlos (Mecánico): Qué clima más loco.
+[08/06/2026 13:14:00] Sujeto OIJ_Falso: Ok, enterado.
+[08/06/2026 13:30:00] Juan Pérez: Voy saliendo del taller.
+[08/06/2026 13:45:00] Carlos (Mecánico): Hablamos más tarde.
+[08/06/2026 14:01:00] Sujeto OIJ_Falso: Ok, enterado.
+[08/06/2026 14:16:00] Juan Pérez: [Adjunto: evidencia_dia08_04.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[08/06/2026 14:32:00] Carlos (Mecánico): Dele, coordinamos luego.
+[08/06/2026 14:48:00] Carlos (Mecánico): Me avisa cualquier cosa.
+[08/06/2026 15:03:00] Ana (Logística): ¿Cómo va el día?
+[08/06/2026 15:19:00] Carlos (Mecánico): Lleve el dinero en efectivo completo.
+[08/06/2026 15:34:00] Sujeto OIJ_Falso: Lleve el dinero en efectivo completo.
+[08/06/2026 15:50:00] Ana (Logística): Ojo con el paquete que se envió.
+[08/06/2026 16:06:00] Sujeto OIJ_Falso: Voy saliendo del taller.
+[08/06/2026 16:21:00] Carlos (Mecánico): Revisé los papeles y todo calza.
+[08/06/2026 16:37:00] Ana (Logística): ¿Cómo va el día?
+[08/06/2026 16:52:00] Carlos (Mecánico): Me avisa cualquier cosa.
+[08/06/2026 17:08:00] Carlos (Mecánico): ¿Cómo va el día?
+[08/06/2026 17:24:00] Juan Pérez: Me avisa cualquier cosa.
+[08/06/2026 17:39:00] Carlos (Mecánico): Ok, enterado.
+[08/06/2026 17:55:00] Ana (Logística): Qué clima más loco.
+[08/06/2026 18:10:00] Sujeto OIJ_Falso: Todo bien por acá.
+[08/06/2026 18:26:00] Sujeto OIJ_Falso: ¿Cómo va el día?
+[08/06/2026 18:42:00] Carlos (Mecánico): Revisé los papeles y todo calza.
+[08/06/2026 18:57:00] Sujeto OIJ_Falso: Revisé los papeles y todo calza.
+[08/06/2026 19:13:00] Ana (Logística): Me avisa cualquier cosa.
+[08/06/2026 19:28:00] Carlos (Mecánico): Hablamos más tarde.
+[08/06/2026 19:44:00] Ana (Logística): Todo bien por acá.
+[09/06/2026 07:00:00] Sujeto OIJ_Falso: Dele, coordinamos luego.
+[09/06/2026 07:17:00] Juan Pérez: Voy saliendo del taller.
+[09/06/2026 07:34:00] Juan Pérez: Voy saliendo del taller.
+[09/06/2026 07:52:00] Carlos (Mecánico): Ok, enterado.
+[09/06/2026 08:09:00] Carlos (Mecánico): Dele, coordinamos luego.
+[09/06/2026 08:26:00] Juan Pérez: La mercancía ya está distribuida.
+[09/06/2026 08:44:00] Juan Pérez: [Adjunto: evidencia_dia09_01.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[09/06/2026 09:01:00] Carlos (Mecánico): Revisé los papeles y todo calza.
+[09/06/2026 09:18:00] Juan Pérez: Lleve el dinero en efectivo completo.
+[09/06/2026 09:36:00] Sujeto OIJ_Falso: Ok, enterado.
+[09/06/2026 09:53:00] Carlos (Mecánico): Dele, coordinamos luego.
+[09/06/2026 10:10:00] Carlos (Mecánico): ¿Cómo va el día?
+[09/06/2026 10:28:00] Ana (Logística): Hablamos más tarde.
+[09/06/2026 10:45:00] Sujeto OIJ_Falso: Me avisa cualquier cosa.
+[09/06/2026 11:02:00] Carlos (Mecánico): [Adjunto: evidencia_dia09_02.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[09/06/2026 11:20:00] Sujeto OIJ_Falso: Dele, coordinamos luego.
+[09/06/2026 11:37:00] Juan Pérez: Ok, enterado.
+[09/06/2026 11:54:00] Ana (Logística): Ok, enterado.
+[09/06/2026 12:12:00] Carlos (Mecánico): [Adjunto: evidencia_dia09_03.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[09/06/2026 12:29:00] Carlos (Mecánico): Todo bien por acá.
+[09/06/2026 12:46:00] Carlos (Mecánico): Todo bien por acá.
+[09/06/2026 13:04:00] Sujeto OIJ_Falso: [Adjunto: evidencia_dia09_04.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[09/06/2026 13:21:00] Sujeto OIJ_Falso: Revisé los papeles y todo calza.
+[09/06/2026 13:38:00] Ana (Logística): Hablamos más tarde.
+[09/06/2026 13:56:00] Sujeto OIJ_Falso: Dele, coordinamos luego.
+[09/06/2026 14:13:00] Ana (Logística): Voy saliendo del taller.
+[09/06/2026 14:30:00] Carlos (Mecánico): Hablamos más tarde.
+[09/06/2026 14:48:00] Ana (Logística): Qué clima más loco.
+[09/06/2026 15:05:00] Sujeto OIJ_Falso: Ojo con el paquete que se envió.
+[09/06/2026 15:22:00] Sujeto OIJ_Falso: Voy saliendo del taller.
+[09/06/2026 15:40:00] Sujeto OIJ_Falso: Lleve el dinero en efectivo completo.
+[09/06/2026 15:57:00] Ana (Logística): Todo bien por acá.
+[09/06/2026 16:14:00] Juan Pérez: Qué clima más loco.
+[09/06/2026 16:32:00] Carlos (Mecánico): Lleve el dinero en efectivo completo.
+[09/06/2026 16:49:00] Juan Pérez: [Adjunto: evidencia_dia09_05.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[09/06/2026 17:06:00] Juan Pérez: [Adjunto: evidencia_dia09_06.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[09/06/2026 17:24:00] Ana (Logística): Qué clima más loco.
+[09/06/2026 17:41:00] Sujeto OIJ_Falso: Dele, coordinamos luego.
+[09/06/2026 17:58:00] Ana (Logística): Ok, enterado.
+[09/06/2026 18:16:00] Carlos (Mecánico): Qué clima más loco.
+[09/06/2026 18:33:00] Carlos (Mecánico): Ok, enterado.
+[09/06/2026 18:50:00] Juan Pérez: Lleve el dinero en efectivo completo.
+[09/06/2026 19:08:00] Carlos (Mecánico): Hablamos más tarde.
+[09/06/2026 19:25:00] Carlos (Mecánico): Me avisa cualquier cosa.
+[09/06/2026 19:42:00] Ana (Logística): Voy saliendo del taller.
+[10/06/2026 07:00:00] Sujeto OIJ_Falso: Revisé los papeles y todo calza.
+[10/06/2026 07:15:00] Ana (Logística): Ok, enterado.
+[10/06/2026 07:31:00] Juan Pérez: Dele, coordinamos luego.
+[10/06/2026 07:47:00] Ana (Logística): Todo bien por acá.
+[10/06/2026 08:03:00] Juan Pérez: Dele, coordinamos luego.
+[10/06/2026 08:19:00] Ana (Logística): Voy saliendo del taller.
+[10/06/2026 08:35:00] Juan Pérez: Revisé los papeles y todo calza.
+[10/06/2026 08:51:00] Sujeto OIJ_Falso: [Adjunto: evidencia_dia10_01.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[10/06/2026 09:07:00] Carlos (Mecánico): Tenga cuidado con la policía en la zona.
+[10/06/2026 09:23:00] Ana (Logística): [Adjunto: evidencia_dia10_02.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[10/06/2026 09:39:00] Carlos (Mecánico): Mantenga el perfil bajo hoy.
+[10/06/2026 09:55:00] Juan Pérez: Hablamos más tarde.
+[10/06/2026 10:11:00] Juan Pérez: Ok, enterado.
+[10/06/2026 10:26:00] Ana (Logística): ¿Cómo va el día?
+[10/06/2026 10:42:00] Carlos (Mecánico): Tenga cuidado con la policía en la zona.
+[10/06/2026 10:58:00] Juan Pérez: Todo bien por acá.
+[10/06/2026 11:14:00] Juan Pérez: ¿Cómo va el día?
+[10/06/2026 11:30:00] Sujeto OIJ_Falso: Voy saliendo del taller.
+[10/06/2026 11:46:00] Ana (Logística): Ok, enterado.
+[10/06/2026 12:02:00] Sujeto OIJ_Falso: Ok, enterado.
+[10/06/2026 12:18:00] Ana (Logística): ¿Cómo va el día?
+[10/06/2026 12:34:00] Juan Pérez: Me avisa cualquier cosa.
+[10/06/2026 12:50:00] Carlos (Mecánico): Mantenga el perfil bajo hoy.
+[10/06/2026 13:06:00] Sujeto OIJ_Falso: Tenga cuidado con la policía en la zona.
+[10/06/2026 13:22:00] Juan Pérez: Me avisa cualquier cosa.
+[10/06/2026 13:37:00] Sujeto OIJ_Falso: Dele, coordinamos luego.
+[10/06/2026 13:53:00] Carlos (Mecánico): [Adjunto: evidencia_dia10_03.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[10/06/2026 14:09:00] Carlos (Mecánico): Qué clima más loco.
+[10/06/2026 14:25:00] Juan Pérez: Voy saliendo del taller.
+[10/06/2026 14:41:00] Ana (Logística): Todo bien por acá.
+[10/06/2026 14:57:00] Carlos (Mecánico): [Adjunto: evidencia_dia10_04.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[10/06/2026 15:13:00] Juan Pérez: Lleve el dinero en efectivo completo.
+[10/06/2026 15:29:00] Juan Pérez: Tenga cuidado con la policía en la zona.
+[10/06/2026 15:45:00] Sujeto OIJ_Falso: Lleve el dinero en efectivo completo.
+[10/06/2026 16:01:00] Carlos (Mecánico): Ok, enterado.
+[10/06/2026 16:17:00] Juan Pérez: Todo bien por acá.
+[10/06/2026 16:33:00] Juan Pérez: [Adjunto: evidencia_dia10_05.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[10/06/2026 16:48:00] Ana (Logística): Hablamos más tarde.
+[10/06/2026 17:04:00] Sujeto OIJ_Falso: [Adjunto: evidencia_dia10_06.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[10/06/2026 17:20:00] Juan Pérez: Ok, enterado.
+[10/06/2026 17:36:00] Ana (Logística): Me avisa cualquier cosa.
+[10/06/2026 17:52:00] Juan Pérez: [Adjunto: evidencia_dia10_07.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[10/06/2026 18:08:00] Sujeto OIJ_Falso: Dele, coordinamos luego.
+[10/06/2026 18:24:00] Juan Pérez: Me avisa cualquier cosa.
+[10/06/2026 18:40:00] Sujeto OIJ_Falso: Ok, enterado.
+[10/06/2026 18:56:00] Ana (Logística): Dele, coordinamos luego.
+[10/06/2026 19:12:00] Carlos (Mecánico): Todo bien por acá.
+[10/06/2026 19:28:00] Carlos (Mecánico): Ok, enterado.
+[10/06/2026 19:44:00] Ana (Logística): Lleve el dinero en efectivo completo.
+[11/06/2026 07:00:00] Carlos (Mecánico): ¿Cómo va el día?
+[11/06/2026 07:13:00] Carlos (Mecánico): Me avisa cualquier cosa.
+[11/06/2026 07:27:00] Juan Pérez: Ok, enterado.
+[11/06/2026 07:41:00] Ana (Logística): Ok, enterado.
+[11/06/2026 07:55:00] Carlos (Mecánico): Dele, coordinamos luego.
+[11/06/2026 08:09:00] Carlos (Mecánico): Hablamos más tarde.
+[11/06/2026 08:23:00] Sujeto OIJ_Falso: [Adjunto: evidencia_dia11_01.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[11/06/2026 08:37:00] Juan Pérez: [Adjunto: evidencia_dia11_02.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[11/06/2026 08:51:00] Ana (Logística): [Adjunto: evidencia_dia11_03.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[11/06/2026 09:05:00] Ana (Logística): Qué clima más loco.
+[11/06/2026 09:19:00] Carlos (Mecánico): Qué clima más loco.
+[11/06/2026 09:33:00] Juan Pérez: Lleve el dinero en efectivo completo.
+[11/06/2026 09:47:00] Carlos (Mecánico): [Adjunto: evidencia_dia11_04.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[11/06/2026 10:01:00] Ana (Logística): Ok, enterado.
+[11/06/2026 10:15:00] Sujeto OIJ_Falso: Hablamos más tarde.
+[11/06/2026 10:28:00] Juan Pérez: Ojo con el paquete que se envió.
+[11/06/2026 10:42:00] Carlos (Mecánico): [Adjunto: evidencia_dia11_05.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[11/06/2026 10:56:00] Sujeto OIJ_Falso: Me avisa cualquier cosa.
+[11/06/2026 11:10:00] Juan Pérez: Ok, enterado.
+[11/06/2026 11:24:00] Carlos (Mecánico): Ok, enterado.
+[11/06/2026 11:38:00] Sujeto OIJ_Falso: ¿Cómo va el día?
+[11/06/2026 11:52:00] Sujeto OIJ_Falso: Dele, coordinamos luego.
+[11/06/2026 12:06:00] Ana (Logística): Dele, coordinamos luego.
+[11/06/2026 12:20:00] Sujeto OIJ_Falso: [Adjunto: evidencia_dia11_06.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[11/06/2026 12:34:00] Ana (Logística): Hablamos más tarde.
+[11/06/2026 12:48:00] Carlos (Mecánico): Hablamos más tarde.
+[11/06/2026 13:02:00] Ana (Logística): [Adjunto: evidencia_dia11_07.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[11/06/2026 13:16:00] Juan Pérez: Revisé los papeles y todo calza.
+[11/06/2026 13:30:00] Ana (Logística): La mercancía ya está distribuida.
+[11/06/2026 13:43:00] Sujeto OIJ_Falso: ¿Cómo va el día?
+[11/06/2026 13:57:00] Carlos (Mecánico): Qué clima más loco.
+[11/06/2026 14:11:00] Carlos (Mecánico): Voy saliendo del taller.
+[11/06/2026 14:25:00] Sujeto OIJ_Falso: [Adjunto: evidencia_dia11_08.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[11/06/2026 14:39:00] Ana (Logística): Qué clima más loco.
+[11/06/2026 14:53:00] Juan Pérez: Me avisa cualquier cosa.
+[11/06/2026 15:07:00] Carlos (Mecánico): Revisé los papeles y todo calza.
+[11/06/2026 15:21:00] Juan Pérez: ¿Cómo va el día?
+[11/06/2026 15:35:00] Carlos (Mecánico): ¿El jefe sabe de este movimiento?
+[11/06/2026 15:49:00] Sujeto OIJ_Falso: Dele, coordinamos luego.
+[11/06/2026 16:03:00] Sujeto OIJ_Falso: [Adjunto: evidencia_dia11_09.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[11/06/2026 16:17:00] Sujeto OIJ_Falso: [Adjunto: evidencia_dia11_10.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[11/06/2026 16:31:00] Ana (Logística): Voy saliendo del taller.
+[11/06/2026 16:45:00] Juan Pérez: ¿Cómo va el día?
+[11/06/2026 16:58:00] Juan Pérez: ¿El jefe sabe de este movimiento?
+[11/06/2026 17:12:00] Ana (Logística): Tenga cuidado con la policía en la zona.
+[11/06/2026 17:26:00] Juan Pérez: Revisé los papeles y todo calza.
+[11/06/2026 17:40:00] Carlos (Mecánico): Qué clima más loco.
+[11/06/2026 17:54:00] Ana (Logística): Hablamos más tarde.
+[11/06/2026 18:08:00] Carlos (Mecánico): Hablamos más tarde.
+[11/06/2026 18:22:00] Juan Pérez: Me avisa cualquier cosa.
+[11/06/2026 18:36:00] Carlos (Mecánico): Lleve el dinero en efectivo completo.
+[11/06/2026 18:50:00] Ana (Logística): Todo bien por acá.
+[11/06/2026 19:04:00] Carlos (Mecánico): Qué clima más loco.
+[11/06/2026 19:18:00] Juan Pérez: Voy saliendo del taller.
+[11/06/2026 19:32:00] Sujeto OIJ_Falso: Revisé los papeles y todo calza.
+[11/06/2026 19:46:00] Sujeto OIJ_Falso: Me avisa cualquier cosa.
+[12/06/2026 07:00:00] Carlos (Mecánico): Me avisa cualquier cosa.
+[12/06/2026 07:15:00] Juan Pérez: Ojo con el paquete que se envió.
+[12/06/2026 07:30:00] Juan Pérez: Dele, coordinamos luego.
+[12/06/2026 07:45:00] Carlos (Mecánico): Revisé los papeles y todo calza.
+[12/06/2026 08:00:00] Ana (Logística): Todo bien por acá.
+[12/06/2026 08:15:00] Sujeto OIJ_Falso: Dele, coordinamos luego.
+[12/06/2026 08:30:00] Ana (Logística): Dele, coordinamos luego.
+[12/06/2026 08:45:00] Sujeto OIJ_Falso: Voy saliendo del taller.
+[12/06/2026 09:00:00] Sujeto OIJ_Falso: [Adjunto: evidencia_dia12_01.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[12/06/2026 09:15:00] Sujeto OIJ_Falso: Qué clima más loco.
+[12/06/2026 09:30:00] Sujeto OIJ_Falso: Dele, coordinamos luego.
+[12/06/2026 09:45:00] Carlos (Mecánico): ¿Cómo va el día?
+[12/06/2026 10:00:00] Juan Pérez: Revisé los papeles y todo calza.
+[12/06/2026 10:15:00] Juan Pérez: Dele, coordinamos luego.
+[12/06/2026 10:30:00] Juan Pérez: Revisé los papeles y todo calza.
+[12/06/2026 10:44:00] Juan Pérez: Voy saliendo del taller.
+[12/06/2026 11:00:00] Ana (Logística): Dele, coordinamos luego.
+[12/06/2026 11:15:00] Carlos (Mecánico): Me avisa cualquier cosa.
+[12/06/2026 11:30:00] Juan Pérez: La mercancía ya está distribuida.
+[12/06/2026 11:45:00] Ana (Logística): Hablamos más tarde.
+[12/06/2026 12:00:00] Sujeto OIJ_Falso: Dele, coordinamos luego.
+[12/06/2026 12:15:00] Juan Pérez: ¿Cómo va el día?
+[12/06/2026 12:30:00] Juan Pérez: Hablamos más tarde.
+[12/06/2026 12:45:00] Carlos (Mecánico): Revisé los papeles y todo calza.
+[12/06/2026 13:00:00] Carlos (Mecánico): Qué clima más loco.
+[12/06/2026 13:15:00] Juan Pérez: Hablamos más tarde.
+[12/06/2026 13:30:00] Ana (Logística): Qué clima más loco.
+[12/06/2026 13:45:00] Juan Pérez: Qué clima más loco.
+[12/06/2026 14:00:00] Ana (Logística): [Adjunto: evidencia_dia12_02.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[12/06/2026 14:15:00] Carlos (Mecánico): [Adjunto: evidencia_dia12_03.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[12/06/2026 14:29:00] Ana (Logística): Revisé los papeles y todo calza.
+[12/06/2026 14:45:00] Juan Pérez: ¿Cómo va el día?
+[12/06/2026 15:00:00] Sujeto OIJ_Falso: Revisé los papeles y todo calza.
+[12/06/2026 15:15:00] Sujeto OIJ_Falso: [Adjunto: evidencia_dia12_04.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[12/06/2026 15:30:00] Juan Pérez: Dele, coordinamos luego.
+[12/06/2026 15:45:00] Juan Pérez: Voy saliendo del taller.
+[12/06/2026 16:00:00] Juan Pérez: [Adjunto: evidencia_dia12_05.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[12/06/2026 16:15:00] Carlos (Mecánico): Hablamos más tarde.
+[12/06/2026 16:30:00] Sujeto OIJ_Falso: ¿El jefe sabe de este movimiento?
+[12/06/2026 16:45:00] Sujeto OIJ_Falso: Revisé los papeles y todo calza.
+[12/06/2026 17:00:00] Ana (Logística): [Adjunto: evidencia_dia12_06.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[12/06/2026 17:15:00] Ana (Logística): Mantenga el perfil bajo hoy.
+[12/06/2026 17:30:00] Juan Pérez: Todo bien por acá.
+[12/06/2026 17:45:00] Sujeto OIJ_Falso: Qué clima más loco.
+[12/06/2026 18:00:00] Carlos (Mecánico): [Adjunto: evidencia_dia12_07.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[12/06/2026 18:15:00] Ana (Logística): Qué clima más loco.
+[12/06/2026 18:30:00] Juan Pérez: Qué clima más loco.
+[12/06/2026 18:45:00] Carlos (Mecánico): Todo bien por acá.
+[12/06/2026 19:00:00] Carlos (Mecánico): Tenga cuidado con la policía en la zona.
+[12/06/2026 19:15:00] Ana (Logística): Todo bien por acá.
+[12/06/2026 19:30:00] Carlos (Mecánico): Qué clima más loco.
+[12/06/2026 19:45:00] Juan Pérez: Voy saliendo del taller.
+[13/06/2026 07:00:00] Carlos (Mecánico): Me avisa cualquier cosa.
+[13/06/2026 07:19:00] Ana (Logística): ¿El jefe sabe de este movimiento?
+[13/06/2026 07:39:00] Juan Pérez: Revisé los papeles y todo calza.
+[13/06/2026 07:58:00] Sujeto OIJ_Falso: Ok, enterado.
+[13/06/2026 08:18:00] Juan Pérez: Me avisa cualquier cosa.
+[13/06/2026 08:37:00] Juan Pérez: [Adjunto: evidencia_dia13_01.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[13/06/2026 08:57:00] Ana (Logística): Voy saliendo del taller.
+[13/06/2026 09:16:00] Carlos (Mecánico): Ok, enterado.
+[13/06/2026 09:36:00] Ana (Logística): [Adjunto: evidencia_dia13_02.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[13/06/2026 09:55:00] Sujeto OIJ_Falso: Todo bien por acá.
+[13/06/2026 10:15:00] Sujeto OIJ_Falso: [Adjunto: evidencia_dia13_03.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[13/06/2026 10:34:00] Juan Pérez: [Adjunto: evidencia_dia13_04.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[13/06/2026 10:54:00] Ana (Logística): [Adjunto: evidencia_dia13_05.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[13/06/2026 11:13:00] Juan Pérez: [Adjunto: evidencia_dia13_06.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[13/06/2026 11:33:00] Carlos (Mecánico): [Adjunto: evidencia_dia13_07.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[13/06/2026 11:52:00] Carlos (Mecánico): Me avisa cualquier cosa.
+[13/06/2026 12:12:00] Juan Pérez: Dele, coordinamos luego.
+[13/06/2026 12:31:00] Juan Pérez: Todo bien por acá.
+[13/06/2026 12:51:00] Juan Pérez: Tenga cuidado con la policía en la zona.
+[13/06/2026 13:10:00] Carlos (Mecánico): Hablamos más tarde.
+[13/06/2026 13:30:00] Carlos (Mecánico): [Adjunto: evidencia_dia13_08.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[13/06/2026 13:49:00] Carlos (Mecánico): Todo bien por acá.
+[13/06/2026 14:09:00] Sujeto OIJ_Falso: Ojo con el paquete que se envió.
+[13/06/2026 14:28:00] Juan Pérez: Voy saliendo del taller.
+[13/06/2026 14:48:00] Juan Pérez: Revisé los papeles y todo calza.
+[13/06/2026 15:07:00] Ana (Logística): Ojo con el paquete que se envió.
+[13/06/2026 15:27:00] Sujeto OIJ_Falso: [Adjunto: evidencia_dia13_09.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[13/06/2026 15:46:00] Sujeto OIJ_Falso: [Adjunto: evidencia_dia13_10.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[13/06/2026 16:06:00] Carlos (Mecánico): Ok, enterado.
+[13/06/2026 16:25:00] Juan Pérez: Qué clima más loco.
+[13/06/2026 16:45:00] Juan Pérez: Revisé los papeles y todo calza.
+[13/06/2026 17:04:00] Sujeto OIJ_Falso: Qué clima más loco.
+[13/06/2026 17:24:00] Carlos (Mecánico): Hablamos más tarde.
+[13/06/2026 17:43:00] Juan Pérez: Todo bien por acá.
+[13/06/2026 18:03:00] Ana (Logística): Mantenga el perfil bajo hoy.
+[13/06/2026 18:22:00] Juan Pérez: ¿Cómo va el día?
+[13/06/2026 18:42:00] Carlos (Mecánico): Ok, enterado.
+[13/06/2026 19:01:00] Sujeto OIJ_Falso: Hablamos más tarde.
+[13/06/2026 19:21:00] Juan Pérez: Hablamos más tarde.
+[13/06/2026 19:40:00] Sujeto OIJ_Falso: Revisé los papeles y todo calza.
+[14/06/2026 07:00:00] Carlos (Mecánico): Hablamos más tarde.
+[14/06/2026 07:16:00] Ana (Logística): Todo bien por acá.
+[14/06/2026 07:32:00] Carlos (Mecánico): Todo bien por acá.
+[14/06/2026 07:48:00] Carlos (Mecánico): ¿Cómo va el día?
+[14/06/2026 08:05:00] Carlos (Mecánico): Hablamos más tarde.
+[14/06/2026 08:21:00] Carlos (Mecánico): Dele, coordinamos luego.
+[14/06/2026 08:37:00] Sujeto OIJ_Falso: Ok, enterado.
+[14/06/2026 08:53:00] Juan Pérez: Hablamos más tarde.
+[14/06/2026 09:10:00] Carlos (Mecánico): Lleve el dinero en efectivo completo.
+[14/06/2026 09:26:00] Ana (Logística): Todo bien por acá.
+[14/06/2026 09:42:00] Ana (Logística): [Adjunto: evidencia_dia14_01.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[14/06/2026 09:58:00] Juan Pérez: Lleve el dinero en efectivo completo.
+[14/06/2026 10:15:00] Juan Pérez: Lleve el dinero en efectivo completo.
+[14/06/2026 10:31:00] Sujeto OIJ_Falso: Todo bien por acá.
+[14/06/2026 10:47:00] Juan Pérez: Hablamos más tarde.
+[14/06/2026 11:03:00] Carlos (Mecánico): Ok, enterado.
+[14/06/2026 11:20:00] Carlos (Mecánico): [Adjunto: evidencia_dia14_02.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[14/06/2026 11:36:00] Juan Pérez: Lleve el dinero en efectivo completo.
+[14/06/2026 11:52:00] Sujeto OIJ_Falso: [Adjunto: evidencia_dia14_03.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[14/06/2026 12:08:00] Ana (Logística): Voy saliendo del taller.
+[14/06/2026 12:25:00] Ana (Logística): Todo bien por acá.
+[14/06/2026 12:41:00] Carlos (Mecánico): [Adjunto: evidencia_dia14_04.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[14/06/2026 12:57:00] Juan Pérez: La mercancía ya está distribuida.
+[14/06/2026 13:13:00] Juan Pérez: Mantenga el perfil bajo hoy.
+[14/06/2026 13:30:00] Sujeto OIJ_Falso: Voy saliendo del taller.
+[14/06/2026 13:46:00] Sujeto OIJ_Falso: Hablamos más tarde.
+[14/06/2026 14:02:00] Carlos (Mecánico): ¿Cómo va el día?
+[14/06/2026 14:18:00] Carlos (Mecánico): Hablamos más tarde.
+[14/06/2026 14:35:00] Carlos (Mecánico): Dele, coordinamos luego.
+[14/06/2026 14:51:00] Ana (Logística): La mercancía ya está distribuida.
+[14/06/2026 15:07:00] Sujeto OIJ_Falso: [Adjunto: evidencia_dia14_05.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[14/06/2026 15:23:00] Carlos (Mecánico): [Adjunto: evidencia_dia14_06.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[14/06/2026 15:40:00] Carlos (Mecánico): [Adjunto: evidencia_dia14_07.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[14/06/2026 15:56:00] Sujeto OIJ_Falso: Hablamos más tarde.
+[14/06/2026 16:12:00] Juan Pérez: [Adjunto: evidencia_dia14_08.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[14/06/2026 16:28:00] Juan Pérez: [Adjunto: evidencia_dia14_09.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[14/06/2026 16:45:00] Carlos (Mecánico): Revisé los papeles y todo calza.
+[14/06/2026 17:01:00] Carlos (Mecánico): Qué clima más loco.
+[14/06/2026 17:17:00] Ana (Logística): Hablamos más tarde.
+[14/06/2026 17:33:00] Carlos (Mecánico): La mercancía ya está distribuida.
+[14/06/2026 17:50:00] Ana (Logística): Revisé los papeles y todo calza.
+[14/06/2026 18:06:00] Carlos (Mecánico): [Adjunto: evidencia_dia14_10.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[14/06/2026 18:22:00] Ana (Logística): ¿Cómo va el día?
+[14/06/2026 18:38:00] Carlos (Mecánico): Me avisa cualquier cosa.
+[14/06/2026 18:55:00] Juan Pérez: Lleve el dinero en efectivo completo.
+[14/06/2026 19:11:00] Ana (Logística): Me avisa cualquier cosa.
+[14/06/2026 19:27:00] Sujeto OIJ_Falso: ¿Cómo va el día?
+[14/06/2026 19:43:00] Sujeto OIJ_Falso: Ojo con el paquete que se envió.
+[15/06/2026 07:00:00] Carlos (Mecánico): Revisé los papeles y todo calza.
+[15/06/2026 07:15:00] Carlos (Mecánico): Revisé los papeles y todo calza.
+[15/06/2026 07:30:00] Juan Pérez: Me avisa cualquier cosa.
+[15/06/2026 07:45:00] Carlos (Mecánico): Lleve el dinero en efectivo completo.
+[15/06/2026 08:01:00] Carlos (Mecánico): ¿Cómo va el día?
+[15/06/2026 08:16:00] Carlos (Mecánico): Hablamos más tarde.
+[15/06/2026 08:31:00] Sujeto OIJ_Falso: [Adjunto: evidencia_dia15_01.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[15/06/2026 08:47:00] Carlos (Mecánico): Ok, enterado.
+[15/06/2026 09:02:00] Ana (Logística): Todo bien por acá.
+[15/06/2026 09:17:00] Ana (Logística): Revisé los papeles y todo calza.
+[15/06/2026 09:32:00] Carlos (Mecánico): Ok, enterado.
+[15/06/2026 09:48:00] Juan Pérez: Ok, enterado.
+[15/06/2026 10:03:00] Sujeto OIJ_Falso: Ok, enterado.
+[15/06/2026 10:18:00] Sujeto OIJ_Falso: Qué clima más loco.
+[15/06/2026 10:34:00] Carlos (Mecánico): Hablamos más tarde.
+[15/06/2026 10:49:00] Ana (Logística): Todo bien por acá.
+[15/06/2026 11:04:00] Sujeto OIJ_Falso: Qué clima más loco.
+[15/06/2026 11:20:00] Carlos (Mecánico): Revisé los papeles y todo calza.
+[15/06/2026 11:35:00] Juan Pérez: Hablamos más tarde.
+[15/06/2026 11:50:00] Ana (Logística): Voy saliendo del taller.
+[15/06/2026 12:05:00] Carlos (Mecánico): Qué clima más loco.
+[15/06/2026 12:21:00] Sujeto OIJ_Falso: Dele, coordinamos luego.
+[15/06/2026 12:36:00] Ana (Logística): [Adjunto: evidencia_dia15_02.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[15/06/2026 12:51:00] Juan Pérez: [Adjunto: evidencia_dia15_03.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[15/06/2026 13:07:00] Ana (Logística): Dele, coordinamos luego.
+[15/06/2026 13:22:00] Carlos (Mecánico): Ojo con el paquete que se envió.
+[15/06/2026 13:37:00] Carlos (Mecánico): [Adjunto: evidencia_dia15_04.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[15/06/2026 13:52:00] Sujeto OIJ_Falso: Todo bien por acá.
+[15/06/2026 14:08:00] Sujeto OIJ_Falso: Me avisa cualquier cosa.
+[15/06/2026 14:23:00] Juan Pérez: [Adjunto: evidencia_dia15_05.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[15/06/2026 14:38:00] Juan Pérez: Ojo con el paquete que se envió.
+[15/06/2026 14:54:00] Carlos (Mecánico): Dele, coordinamos luego.
+[15/06/2026 15:09:00] Carlos (Mecánico): Me avisa cualquier cosa.
+[15/06/2026 15:24:00] Ana (Logística): Voy saliendo del taller.
+[15/06/2026 15:40:00] Carlos (Mecánico): Me avisa cualquier cosa.
+[15/06/2026 15:55:00] Carlos (Mecánico): ¿El jefe sabe de este movimiento?
+[15/06/2026 16:10:00] Sujeto OIJ_Falso: Tenga cuidado con la policía en la zona.
+[15/06/2026 16:25:00] Ana (Logística): Ok, enterado.
+[15/06/2026 16:41:00] Carlos (Mecánico): [Adjunto: evidencia_dia15_06.jpg] Revisen la foto del objeto de control que se procesó el día de hoy.
+[15/06/2026 16:56:00] Ana (Logística): Voy saliendo del taller.
+[15/06/2026 17:11:00] Sujeto OIJ_Falso: Voy saliendo del taller.
+[15/06/2026 17:27:00] Carlos (Mecánico): Dele, coordinamos luego.
+[15/06/2026 17:42:00] Juan Pérez: Todo bien por acá.
+[15/06/2026 17:57:00] Carlos (Mecánico): Ok, enterado.
+[15/06/2026 18:12:00] Carlos (Mecánico): Qué clima más loco.
+[15/06/2026 18:28:00] Ana (Logística): Ok, enterado.
+[15/06/2026 18:43:00] Carlos (Mecánico): Todo bien por acá.
+[15/06/2026 18:58:00] Juan Pérez: Todo bien por acá.
+[15/06/2026 19:14:00] Sujeto OIJ_Falso: Revisé los papeles y todo calza.
+[15/06/2026 19:29:00] Ana (Logística): Todo bien por acá.
+[15/06/2026 19:44:00] Juan Pérez: Hablamos más tarde.

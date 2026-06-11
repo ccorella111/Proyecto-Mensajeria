@@ -1,0 +1,50 @@
+[05:48:02] Suspechoso_ID_51: Alerta en Cañas para mover servidores. IP terminal: 192.168.50.119
+[19:18:53] Suspechoso_ID_65: Alerta en Pital para revisar perfiles. IP terminal: 192.168.70.91
+[21:11:44] Suspechoso_ID_36: Alerta en Fortuna para cambiar cifrado de IPs. IP terminal: 192.168.224.37
+[11:09:15] Suspechoso_ID_12: Alerta en Cañas para cambiar cifrado de IPs. IP terminal: 192.168.114.198
+[17:23:28] Suspechoso_ID_21: Alerta en Laguna de Arenal para revisar perfiles. IP terminal: 192.168.162.159
+[15:43:24] Suspechoso_ID_84: Alerta en San Carlos para cambiar cifrado de IPs. IP terminal: 192.168.98.195
+[15:11:48] Suspechoso_ID_19: Alerta en Fortuna para mover servidores. IP terminal: 192.168.130.108
+[22:51:20] Suspechoso_ID_45: Alerta en Pital para revisar perfiles. IP terminal: 192.168.152.89
+[00:24:54] Suspechoso_ID_53: Alerta en Laguna de Arenal para cambiar cifrado de IPs. IP terminal: 192.168.7.5
+[12:17:52] Suspechoso_ID_11: Alerta en Fortuna para coordinar desembarco. IP terminal: 192.168.227.181
+[02:05:08] Suspechoso_ID_85: Alerta en Cañas para coordinar desembarco. IP terminal: 192.168.190.186
+[05:36:42] Suspechoso_ID_88: Alerta en San Carlos para revisar perfiles. IP terminal: 192.168.226.224
+[05:42:15] Suspechoso_ID_61: Alerta en Laguna de Arenal para coordinar desembarco. IP terminal: 192.168.51.101
+[03:34:26] Suspechoso_ID_30: Alerta en Pital para eliminar registros. IP terminal: 192.168.139.49
+[23:19:54] Suspechoso_ID_14: Alerta en Cañas para mover servidores. IP terminal: 192.168.38.5
+[11:28:49] Suspechoso_ID_67: Alerta en Pital para mover servidores. IP terminal: 192.168.187.203
+[10:45:39] Suspechoso_ID_59: Alerta en Laguna de Arenal para revisar perfiles. IP terminal: 192.168.167.23
+[16:13:26] Suspechoso_ID_36: Alerta en Fortuna para cambiar cifrado de IPs. IP terminal: 192.168.78.141
+[14:25:04] Suspechoso_ID_21: Alerta en Cañas para mover servidores. IP terminal: 192.168.131.131
+[04:05:46] Suspechoso_ID_38: Alerta en Laguna de Arenal para eliminar registros. IP terminal: 192.168.208.209
+[02:56:54] Suspechoso_ID_69: Alerta en San Carlos para revisar perfiles. IP terminal: 192.168.6.8
+[07:24:30] Suspechoso_ID_10: Alerta en Cañas para coordinar desembarco. IP terminal: 192.168.175.166
+[10:55:19] Suspechoso_ID_47: Alerta en Cañas para cambiar cifrado de IPs. IP terminal: 192.168.94.44
+[16:15:17] Suspechoso_ID_22: Alerta en Fortuna para coordinar desembarco. IP terminal: 192.168.29.180
+[13:02:19] Suspechoso_ID_42: Alerta en Laguna de Arenal para revisar perfiles. IP terminal: 192.168.232.196
+[13:27:06] Suspechoso_ID_45: Alerta en Fortuna para eliminar registros. IP terminal: 192.168.98.231
+[21:53:42] Suspechoso_ID_88: Alerta en Cañas para eliminar registros. IP terminal: 192.168.178.238
+[22:51:47] Suspechoso_ID_66: Alerta en Cañas para coordinar desembarco. IP terminal: 192.168.239.92
+[10:12:00] Suspechoso_ID_65: Alerta en Laguna de Arenal para eliminar registros. IP terminal: 192.168.115.222
+[13:48:46] Suspechoso_ID_96: Alerta en San Carlos para cambiar cifrado de IPs. IP terminal: 192.168.28.70
+[16:34:55] Suspechoso_ID_24: Alerta en Fortuna para cambiar cifrado de IPs. IP terminal: 192.168.23.221
+[22:33:24] Suspechoso_ID_81: Alerta en San Carlos para eliminar registros. IP terminal: 192.168.252.216
+[21:19:59] Suspechoso_ID_67: Alerta en Pital para coordinar desembarco. IP terminal: 192.168.108.52
+[04:36:02] Suspechoso_ID_33: Alerta en Cañas para revisar perfiles. IP terminal: 192.168.132.11
+[06:18:33] Suspechoso_ID_79: Alerta en San Carlos para cambiar cifrado de IPs. IP terminal: 192.168.70.186
+[17:56:30] Suspechoso_ID_33: Alerta en Fortuna para coordinar desembarco. IP terminal: 192.168.1.189
+[06:23:35] Suspechoso_ID_77: Alerta en Laguna de Arenal para eliminar registros. IP terminal: 192.168.32.166
+[23:48:31] Suspechoso_ID_77: Alerta en San Carlos para cambiar cifrado de IPs. IP terminal: 192.168.196.9
+[09:24:25] Suspechoso_ID_25: Alerta en San Carlos para revisar perfiles. IP terminal: 192.168.8.169
+[14:08:34] Suspechoso_ID_65: Alerta en Pital para eliminar registros. IP terminal: 192.168.124.220
+[12:31:48] Suspechoso_ID_39: Alerta en Pital para mover servidores. IP terminal: 192.168.114.23
+[14:09:57] Suspechoso_ID_93: Alerta en Pital para cambiar cifrado de IPs. IP terminal: 192.168.17.171
+[13:22:43] Suspechoso_ID_44: Alerta en Fortuna para eliminar registros. IP terminal: 192.168.244.37
+[11:05:29] Suspechoso_ID_44: Alerta en Pital para eliminar registros. IP terminal: 192.168.230.236
+[01:08:53] Suspechoso_ID_86: Alerta en San Carlos para cambiar cifrado de IPs. IP terminal: 192.168.211.130
+[22:54:00] Suspechoso_ID_43: Alerta en Pital para cambiar cifrado de IPs. IP terminal: 192.168.10.47
+[11:00:24] Suspechoso_ID_22: Alerta en Pital para coordinar desembarco. IP terminal: 192.168.55.140
+[12:09:44] Suspechoso_ID_71: Alerta en San Carlos para mover servidores. IP terminal: 192.168.33.165
+[03:40:05] Suspechoso_ID_67: Alerta en Pital para mover servidores. IP terminal: 192.168.13.165
+[22:37:36] Suspechoso_ID_13: Alerta en Laguna de Arenal para eliminar registros. IP terminal: 192.168.26.161

@@ -1,0 +1,226 @@
+[01/06/2026 08:43:00] Carlos (Mecánico): ¿Traes el arma?
+[01/06/2026 08:18:00] Ana (Logística): Estoy en camino.
+[01/06/2026 08:22:00] Ana (Logística): ¿Cómo vas?
+[01/06/2026 09:29:00] Ana (Logística): Todo bien.
+[01/06/2026 09:48:00] Juan Pérez: Todo bien.
+[01/06/2026 09:48:00] Ana (Logística): Ok.
+[01/06/2026 09:47:00] Ana (Logística): Todo bien.
+[01/06/2026 10:19:00] Juan Pérez: La comida estaba rica.
+[01/06/2026 10:14:00] Sujeto X: Estoy en camino.
+[01/06/2026 10:28:00] Ana (Logística): A qué hora nos vemos?
+[01/06/2026 10:42:00] Sujeto X: Estoy en camino.
+[01/06/2026 10:11:00] Ana (Logística): ¿Cómo vas?
+[01/06/2026 10:46:00] Sujeto X: A qué hora nos vemos?
+[01/06/2026 10:55:00] Ana (Logística): A qué hora nos vemos?
+[01/06/2026 10:25:00] Sujeto X: Todo bien.
+[01/06/2026 11:59:00] Ana (Logística): Todo despejado.
+[01/06/2026 11:59:00] Juan Pérez: Estoy en camino.
+[01/06/2026 11:43:00] Sujeto X: El dinero en efectivo está listo.
+[01/06/2026 11:49:00] Ana (Logística): A qué hora nos vemos?
+[01/06/2026 12:38:00] Sujeto X: ¿Traes el arma?
+[01/06/2026 12:41:00] Carlos (Mecánico): Estoy en camino.
+[01/06/2026 12:40:00] Ana (Logística): Ok.
+[01/06/2026 12:26:00] Carlos (Mecánico): La policía está cerca.
+[01/06/2026 12:03:00] Ana (Logística): ¿Cómo vas?
+[01/06/2026 12:38:00] Juan Pérez: Todo bien.
+[01/06/2026 13:48:00] Juan Pérez: Estoy en camino.
+[01/06/2026 13:07:00] Ana (Logística): ¿Cómo vas?
+[01/06/2026 13:49:00] Carlos (Mecánico): Estoy en camino.
+[01/06/2026 13:30:00] Sujeto X: A qué hora nos vemos?
+[01/06/2026 14:46:00] Ana (Logística): Pasa por el paquete.
+[01/06/2026 14:18:00] Sujeto X: Ok.
+[01/06/2026 14:14:00] Carlos (Mecánico): ¿Cómo vas?
+[01/06/2026 14:44:00] Carlos (Mecánico): ¿Cómo vas?
+[01/06/2026 14:32:00] Carlos (Mecánico): Estoy en camino.
+[01/06/2026 15:36:00] Juan Pérez: Todo bien.
+[01/06/2026 15:42:00] Ana (Logística): ¿Cómo vas?
+[01/06/2026 15:25:00] Carlos (Mecánico): Estoy en camino.
+[01/06/2026 15:34:00] Ana (Logística): Todo bien.
+[01/06/2026 15:54:00] Ana (Logística): ¿Cómo vas?
+[01/06/2026 15:35:00] Sujeto X: ¿Cómo vas?
+[01/06/2026 16:59:00] Sujeto X: La mercancía es valiosa.
+[01/06/2026 16:32:00] Sujeto X: A qué hora nos vemos?
+[01/06/2026 16:58:00] Ana (Logística): Estoy en camino.
+[01/06/2026 16:51:00] Carlos (Mecánico): Todo bien.
+[01/06/2026 16:16:00] Sujeto X: La comida estaba rica.
+[01/06/2026 17:20:00] Carlos (Mecánico): Estoy en camino.
+[01/06/2026 17:16:00] Ana (Logística): La mercancía es valiosa.
+[01/06/2026 17:01:00] Carlos (Mecánico): La policía está cerca.
+[01/06/2026 18:17:00] Ana (Logística): Todo despejado.
+[01/06/2026 18:01:00] Sujeto X: Ok.
+[01/06/2026 18:38:00] Carlos (Mecánico): La comida estaba rica.
+[01/06/2026 18:10:00] Juan Pérez: Todo bien.
+[01/06/2026 18:48:00] Juan Pérez: Ok.
+[01/06/2026 18:53:00] Carlos (Mecánico): Pasa por el paquete.
+[01/06/2026 19:30:00] Ana (Logística): ¿Cómo vas?
+[01/06/2026 19:51:00] Juan Pérez: A qué hora nos vemos?
+[01/06/2026 19:15:00] Sujeto X: ¿Cómo vas?
+[01/06/2026 19:18:00] Ana (Logística): Ok.
+[01/06/2026 19:24:00] Sujeto X: ¿Traes el arma?
+[01/06/2026 19:18:00] Carlos (Mecánico): Todo despejado.
+[01/06/2026 19:12:00] Carlos (Mecánico): ¿Cómo vas?
+[01/06/2026 20:44:00] Ana (Logística): Estoy en camino.
+[01/06/2026 20:42:00] Sujeto X: La comida estaba rica.
+[01/06/2026 20:52:00] Carlos (Mecánico): Todo bien.
+[01/06/2026 20:25:00] Carlos (Mecánico): Todo bien.
+[01/06/2026 21:23:00] Juan Pérez: La comida estaba rica.
+[01/06/2026 21:19:00] Sujeto X: Todo despejado.
+[01/06/2026 21:25:00] Ana (Logística): Todo despejado.
+[01/06/2026 21:50:00] Carlos (Mecánico): Estoy en camino.
+[01/06/2026 22:30:00] Sujeto X: A qué hora nos vemos?
+[01/06/2026 22:57:00] Juan Pérez: La comida estaba rica.
+[01/06/2026 22:19:00] Carlos (Mecánico): El dinero en efectivo está listo.
+[01/06/2026 22:17:00] Carlos (Mecánico): Ok.
+[01/06/2026 22:39:00] Carlos (Mecánico): La comida estaba rica.
+[01/06/2026 22:08:00] Sujeto X: Ok.
+[02/06/2026 08:24:00] Sujeto X: La policía está cerca.
+[02/06/2026 08:37:00] Juan Pérez: Estoy en camino.
+[02/06/2026 08:07:00] Ana (Logística): Estoy en camino.
+[02/06/2026 08:57:00] Juan Pérez: Estoy en camino.
+[02/06/2026 08:15:00] Carlos (Mecánico): Ok.
+[02/06/2026 08:13:00] Carlos (Mecánico): ¿Cómo vas?
+[02/06/2026 08:37:00] Ana (Logística): La mercancía es valiosa.
+[02/06/2026 09:21:00] Juan Pérez: La mercancía es valiosa.
+[02/06/2026 09:31:00] Ana (Logística): Ok.
+[02/06/2026 09:32:00] Ana (Logística): La comida estaba rica.
+[02/06/2026 09:56:00] Ana (Logística): Estoy en camino.
+[02/06/2026 09:03:00] Carlos (Mecánico): Estoy en camino.
+[02/06/2026 09:37:00] Carlos (Mecánico): La comida estaba rica.
+[02/06/2026 10:12:00] Ana (Logística): ¿Traes el arma?
+[02/06/2026 10:05:00] Ana (Logística): Todo bien.
+[02/06/2026 10:30:00] Juan Pérez: ¿Cómo vas?
+[02/06/2026 10:08:00] Carlos (Mecánico): Ok.
+[02/06/2026 11:00:00] Juan Pérez: Todo bien.
+[02/06/2026 11:50:00] Carlos (Mecánico): ¿Cómo vas?
+[02/06/2026 11:46:00] Sujeto X: Ok.
+[02/06/2026 11:56:00] Juan Pérez: Todo bien.
+[02/06/2026 11:09:00] Ana (Logística): Pasa por el paquete.
+[02/06/2026 11:14:00] Ana (Logística): A qué hora nos vemos?
+[02/06/2026 12:18:00] Juan Pérez: Ok.
+[02/06/2026 12:17:00] Carlos (Mecánico): La comida estaba rica.
+[02/06/2026 13:01:00] Juan Pérez: La mercancía es valiosa.
+[02/06/2026 13:52:00] Carlos (Mecánico): La policía está cerca.
+[02/06/2026 13:07:00] Juan Pérez: A qué hora nos vemos?
+[02/06/2026 14:47:00] Carlos (Mecánico): A qué hora nos vemos?
+[02/06/2026 14:02:00] Carlos (Mecánico): A qué hora nos vemos?
+[02/06/2026 14:23:00] Carlos (Mecánico): Ok.
+[02/06/2026 14:51:00] Sujeto X: Ok.
+[02/06/2026 15:04:00] Ana (Logística): El dinero en efectivo está listo.
+[02/06/2026 15:03:00] Juan Pérez: A qué hora nos vemos?
+[02/06/2026 15:07:00] Juan Pérez: La comida estaba rica.
+[02/06/2026 15:47:00] Ana (Logística): Ok.
+[02/06/2026 15:26:00] Sujeto X: La comida estaba rica.
+[02/06/2026 15:45:00] Juan Pérez: A qué hora nos vemos?
+[02/06/2026 15:32:00] Carlos (Mecánico): Todo bien.
+[02/06/2026 15:53:00] Ana (Logística): Todo despejado.
+[02/06/2026 16:49:00] Carlos (Mecánico): Ok.
+[02/06/2026 16:00:00] Carlos (Mecánico): ¿Traes el arma?
+[02/06/2026 16:51:00] Ana (Logística): La policía está cerca.
+[02/06/2026 16:55:00] Ana (Logística): El dinero en efectivo está listo.
+[02/06/2026 16:49:00] Ana (Logística): La comida estaba rica.
+[02/06/2026 17:45:00] Ana (Logística): Todo bien.
+[02/06/2026 17:07:00] Sujeto X: ¿Cómo vas?
+[02/06/2026 17:44:00] Carlos (Mecánico): La comida estaba rica.
+[02/06/2026 17:55:00] Carlos (Mecánico): Todo bien.
+[02/06/2026 17:24:00] Ana (Logística): Estoy en camino.
+[02/06/2026 18:54:00] Sujeto X: A qué hora nos vemos?
+[02/06/2026 18:14:00] Ana (Logística): La policía está cerca.
+[02/06/2026 18:52:00] Ana (Logística): Todo bien.
+[02/06/2026 19:44:00] Carlos (Mecánico): ¿Cómo vas?
+[02/06/2026 19:56:00] Carlos (Mecánico): A qué hora nos vemos?
+[02/06/2026 20:31:00] Sujeto X: Ok.
+[02/06/2026 20:36:00] Sujeto X: Todo despejado.
+[02/06/2026 20:04:00] Juan Pérez: Estoy en camino.
+[02/06/2026 20:44:00] Ana (Logística): Todo bien.
+[02/06/2026 20:28:00] Carlos (Mecánico): ¿Cómo vas?
+[02/06/2026 20:46:00] Sujeto X: ¿Cómo vas?
+[02/06/2026 21:48:00] Sujeto X: La mercancía es valiosa.
+[02/06/2026 21:58:00] Juan Pérez: La comida estaba rica.
+[02/06/2026 21:07:00] Juan Pérez: ¿Cómo vas?
+[02/06/2026 21:03:00] Ana (Logística): Todo bien.
+[02/06/2026 21:21:00] Sujeto X: Todo bien.
+[02/06/2026 22:30:00] Juan Pérez: Todo despejado.
+[02/06/2026 22:59:00] Sujeto X: A qué hora nos vemos?
+[02/06/2026 22:43:00] Juan Pérez: A qué hora nos vemos?
+[02/06/2026 22:06:00] Juan Pérez: Estoy en camino.
+[02/06/2026 22:57:00] Juan Pérez: Estoy en camino.
+[02/06/2026 22:00:00] Carlos (Mecánico): Todo bien.
+[03/06/2026 08:24:00] Juan Pérez: Estoy en camino.
+[03/06/2026 08:45:00] Sujeto X: El dinero en efectivo está listo.
+[03/06/2026 08:53:00] Ana (Logística): Todo bien.
+[03/06/2026 08:06:00] Sujeto X: Todo bien.
+[03/06/2026 09:23:00] Juan Pérez: A qué hora nos vemos?
+[03/06/2026 09:18:00] Sujeto X: ¿Traes el arma?
+[03/06/2026 09:36:00] Sujeto X: ¿Traes el arma?
+[03/06/2026 09:06:00] Ana (Logística): Estoy en camino.
+[03/06/2026 09:04:00] Juan Pérez: A qué hora nos vemos?
+[03/06/2026 09:01:00] Sujeto X: ¿Cómo vas?
+[03/06/2026 10:57:00] Ana (Logística): La comida estaba rica.
+[03/06/2026 10:24:00] Juan Pérez: La policía está cerca.
+[03/06/2026 10:09:00] Juan Pérez: ¿Cómo vas?
+[03/06/2026 10:11:00] Sujeto X: ¿Cómo vas?
+[03/06/2026 11:29:00] Sujeto X: Ok.
+[03/06/2026 11:14:00] Sujeto X: ¿Cómo vas?
+[03/06/2026 11:44:00] Ana (Logística): Todo bien.
+[03/06/2026 11:40:00] Juan Pérez: La mercancía es valiosa.
+[03/06/2026 12:04:00] Carlos (Mecánico): La comida estaba rica.
+[03/06/2026 12:38:00] Sujeto X: La policía está cerca.
+[03/06/2026 12:31:00] Juan Pérez: ¿Traes el arma?
+[03/06/2026 12:58:00] Sujeto X: ¿Cómo vas?
+[03/06/2026 13:21:00] Juan Pérez: Estoy en camino.
+[03/06/2026 13:04:00] Ana (Logística): A qué hora nos vemos?
+[03/06/2026 13:50:00] Carlos (Mecánico): Estoy en camino.
+[03/06/2026 13:28:00] Ana (Logística): ¿Traes el arma?
+[03/06/2026 13:33:00] Sujeto X: Ok.
+[03/06/2026 14:41:00] Sujeto X: El dinero en efectivo está listo.
+[03/06/2026 14:48:00] Carlos (Mecánico): A qué hora nos vemos?
+[03/06/2026 14:18:00] Juan Pérez: Pasa por el paquete.
+[03/06/2026 15:38:00] Ana (Logística): Todo bien.
+[03/06/2026 15:36:00] Ana (Logística): ¿Cómo vas?
+[03/06/2026 15:10:00] Juan Pérez: Ok.
+[03/06/2026 15:55:00] Juan Pérez: ¿Traes el arma?
+[03/06/2026 15:56:00] Ana (Logística): Estoy en camino.
+[03/06/2026 15:59:00] Juan Pérez: Ok.
+[03/06/2026 16:22:00] Juan Pérez: La comida estaba rica.
+[03/06/2026 16:18:00] Carlos (Mecánico): La comida estaba rica.
+[03/06/2026 16:44:00] Juan Pérez: A qué hora nos vemos?
+[03/06/2026 16:30:00] Ana (Logística): ¿Cómo vas?
+[03/06/2026 16:59:00] Ana (Logística): La policía está cerca.
+[03/06/2026 17:17:00] Ana (Logística): La policía está cerca.
+[03/06/2026 17:41:00] Carlos (Mecánico): Ok.
+[03/06/2026 17:41:00] Juan Pérez: El dinero en efectivo está listo.
+[03/06/2026 17:34:00] Juan Pérez: La comida estaba rica.
+[03/06/2026 17:44:00] Juan Pérez: El dinero en efectivo está listo.
+[03/06/2026 17:29:00] Juan Pérez: La comida estaba rica.
+[03/06/2026 18:34:00] Juan Pérez: Todo bien.
+[03/06/2026 18:07:00] Juan Pérez: Ok.
+[03/06/2026 18:28:00] Ana (Logística): ¿Cómo vas?
+[03/06/2026 18:01:00] Sujeto X: ¿Cómo vas?
+[03/06/2026 18:51:00] Carlos (Mecánico): Ok.
+[03/06/2026 18:44:00] Ana (Logística): Todo despejado.
+[03/06/2026 19:54:00] Sujeto X: La comida estaba rica.
+[03/06/2026 19:45:00] Ana (Logística): A qué hora nos vemos?
+[03/06/2026 19:34:00] Ana (Logística): Ok.
+[03/06/2026 19:32:00] Ana (Logística): Ok.
+[03/06/2026 19:19:00] Carlos (Mecánico): Pasa por el paquete.
+[03/06/2026 19:25:00] Juan Pérez: Ok.
+[03/06/2026 19:37:00] Sujeto X: La comida estaba rica.
+[03/06/2026 19:45:00] Juan Pérez: El dinero en efectivo está listo.
+[03/06/2026 20:50:00] Sujeto X: La policía está cerca.
+[03/06/2026 20:36:00] Ana (Logística): A qué hora nos vemos?
+[03/06/2026 20:00:00] Sujeto X: Todo bien.
+[03/06/2026 20:54:00] Ana (Logística): ¿Cómo vas?
+[03/06/2026 20:11:00] Carlos (Mecánico): La comida estaba rica.
+[03/06/2026 20:26:00] Juan Pérez: A qué hora nos vemos?
+[03/06/2026 20:28:00] Sujeto X: ¿Cómo vas?
+[03/06/2026 20:03:00] Sujeto X: ¿Cómo vas?
+[03/06/2026 21:40:00] Juan Pérez: A qué hora nos vemos?
+[03/06/2026 21:07:00] Carlos (Mecánico): La comida estaba rica.
+[03/06/2026 21:25:00] Carlos (Mecánico): ¿Traes el arma?
+[03/06/2026 21:12:00] Sujeto X: A qué hora nos vemos?
+[03/06/2026 21:30:00] Sujeto X: Todo bien.
+[03/06/2026 21:36:00] Ana (Logística): Estoy en camino.
+[03/06/2026 21:14:00] Juan Pérez: Todo despejado.
+[03/06/2026 22:25:00] Sujeto X: Ok.
+[03/06/2026 22:59:00] Carlos (Mecánico): Estoy en camino.
+[03/06/2026 22:46:00] Ana (Logística): A qué hora nos vemos?
