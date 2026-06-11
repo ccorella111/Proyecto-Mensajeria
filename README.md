@@ -17,7 +17,7 @@ El núcleo del proyecto aplica de forma práctica principios fundamentales de **
 ---
 
 ## Arquitecture y Tecnologías Utilizadas
-El sistema se encuentra completamente desacoplado en componentes especializados que colaboran en paralelo[cite: 12, 26]:
+El sistema se encuentra completamente desacoplado en componentes especializados que colaboran en paralelo:
 
 * **Interfaz y Dashboard de Monitoreo (`PyQt5`):** Panel gráfico en tiempo real que permite crear casos de análisis, consultar tareas activas/fallidas y visualizar gráficos de uso de recursos
 * **Procesamiento de Audio (`whisper`):** Worker especializado en tareas de *Speech-to-Text* para la transcripción automatizada de notas de voz
@@ -61,3 +61,22 @@ Sigue estos pasos de manera estricta para configurar y ejecutar la infraestructu
    ```bash
    git clone https://github.com/ccorella111/Proyecto-Mensajeria.git
    cd Proyecto-Mensajeria
+
+2. **Crear y activar el entorno virtual:**
+   ```bash
+   python -m venv venv
+
+   # En Windows (PowerShell):
+   .\venv\Scripts\activate
+
+   # En Linux/macOS:
+   source venv/bin/activate
+
+3. **Instalar las dependencias del proyecto:**
+   ```bash
+   pip install -r requirements.txt
+
+4. **Ejecutar la infraestructura y el Dashboard:**
+   Para inicializar el sistema de control, la interfaz gráfica de monitoreo y el flujo asíncrono, ejecuta el script principal de la GUI:
+   ```bash
+   python main_gui.py
